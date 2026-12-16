@@ -1,173 +1,100 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Malki Aman, Data Analyst, AI Automation Engineer and Web Solutions Engineer based in Islamabad, Pakistan. A small diagram shows data moving through collect, validate and automate stages.">
-</picture>
+<p><img src="./assets/banner.svg" width="100%" alt="Malki Aman. Data quality, automation, and the apps around them. Islamabad, Pakistan."></p>
 
-<p align="center">
-  <a href="mailto:mail.malkiaman@gmail.com"><img src="https://img.shields.io/badge/Email-mail.malkiaman%40gmail.com-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: mail.malkiaman@gmail.com"></a>
-  <img src="https://img.shields.io/badge/Based_in-Islamabad,_Pakistan-24292F?style=for-the-badge" alt="Based in Islamabad, Pakistan">
-</p>
+I'm a data analyst and automation engineer. I check survey data for a World Bank-funded programme, automate the repetitive work around it, and build the web, mobile and desktop apps people use to act on it. I also teach Power BI and data analytics.
 
-<h3 align="center">I build the systems that make data trustworthy and work effortless.</h3>
+Gold Medalist, BS Computer Science, University of Swabi (2025).
 
-<p align="center">
-  Hi, I'm Malki, a data analyst and automation engineer from Pakistan and a Gold Medalist in Computer Science.
-  Over the past two years I've built data quality pipelines for World Bank-funded surveys, AI workflows that save teams hours every week,
-  and web apps that put machine learning in front of real users. I also teach Power BI and data analytics, so I'm used to making complex work easy to understand.
-</p>
+**[mail.malkiaman@gmail.com](mailto:mail.malkiaman@gmail.com)** &nbsp; **[zamatechnology.com](https://zamatechnology.com)**
 
-<br>
+## Catching bad data while the team is still in the field
 
-## What I bring
+<p><img src="./assets/survey-qa.webp" width="100%" alt="Six survey exports (listing, tracking, household, student, school and driver) go through Python checks within each survey and between surveys, producing a daily error log, enumerator performance and a weekly summary with dashboards."></p>
 
-**Data you can rely on.** I design validation pipelines, error logs and QA reporting for large field surveys, so problems get caught in hours instead of days.
+At Alliance of Excellence I built the Python pipeline that validates six linked surveys, plus the Power BI and Next.js dashboards that show the results. It cut manual QA effort by about 65%, and rule changes that took days now take minutes.
 
-**Automation that pays for itself.** With Python, n8n and LLM APIs, I turn slow, repetitive processes into workflows that run on their own.
+`Python` `pandas` `YAML` `SurveyCTO` `Power BI` `Next.js`
 
-**Dashboards people actually use.** I build Power BI reports with DAX and Power Query that give managers a clear, live view of performance and quality.
+## Globvia, an app for students looking abroad
 
-**Products, not just prototypes.** I take machine learning models all the way to working apps with FastAPI, Flask and React, deployed and ready to use.
+<p><img src="./assets/globvia.webp" width="100%" alt="Four Globvia screens: the discover feed, eligibility filters, a summer school listing, and saved deadlines."></p>
 
-<br>
+An Android app that helps university students in Pakistan find scholarships, internships and funded programmes, and see which ones they qualify for. I designed it in Figma and built the app, the API and the admin panel. In development, private repository.
+
+`React Native` `Expo` `TypeScript` `Node.js` `PostgreSQL` `Figma`
+
+## More projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/onrent.webp" width="100%" alt="OnRent home page with the headline Rent a home you'll love coming back to, and a property search bar.">
+<h3>OnRent</h3>
+A rental marketplace for homes, short stays and business spaces in six cities, in English and Urdu.
+<br><br><sub>React, Node.js, Express, MySQL. Private repository.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://urine-hydration-stone-risk-detectio.vercel.app"><img src="./assets/hydration.webp" width="100%" alt="Hydration screening app home page with a sample risk summary."></a>
+<h3>Hydration and stone risk screening</h3>
+Estimates hydration and kidney stone risk from a photo of a urine sample. Built for a medical student's project, for education and not diagnosis.
+<br><br><sub>FastAPI, OpenCV, scikit-learn, React. <a href="https://urine-hydration-stone-risk-detectio.vercel.app">Live demo</a>, <a href="https://github.com/malkiaman-dev/Urine-Hydration-Stone-Risk-Detection-System">source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://zamatechnology.com"><img src="./assets/zama.webp" width="100%" alt="Zama Technology website home page."></a>
+<h3>Zama Technology website</h3>
+An animated company site with 3D graphics, service pages and lead capture.
+<br><br><sub>React, Vite, Three.js, GSAP. <a href="https://zamatechnology.com">Visit the site</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/malkiaman-dev/PIDC_Workplan_Maker"><img src="./assets/workplan.webp" width="100%" alt="Workplan Maker form with fields for district, staffing and dates."></a>
+<h3>Fieldwork workplan maker</h3>
+Turns staffing and targets into a survey schedule that skips weekly offs and Pakistan's public holidays, with CSV and Word export.
+<br><br><sub>JavaScript, HTML, CSS. <a href="https://github.com/malkiaman-dev/PIDC_Workplan_Maker">Source</a></sub>
+</td>
+</tr>
+</table>
+
+**Business software for small companies** (private client work)
+
+- **Shop billing and inventory:** an offline Windows app with sales tax invoices, stock, expenses and profit reports. Electron, React, SQLite.
+- **Print shop billing:** a portable Windows app for invoices, receipts, overdue balances and WhatsApp sharing. Python, SQLite.
+- **Accounts ledger:** replaced a 69-account Excel workbook, and lists every place where the old formulas were wrong. Node.js.
+
+**Also on GitHub:** [crop yield prediction](https://github.com/malkiaman-dev/crop-yield-prediction), [FAQ chatbot with sources](https://github.com/malkiaman-dev/customer-feedback-chatbot), [Google Maps data extractor](https://github.com/malkiaman-dev/GoogleMapDataExtractor), [TechTide Studio website](https://github.com/malkiaman-dev/TechTideStudio), [email automation tools](https://github.com/malkiaman-dev/Email-Automation-System)
+
+## What I work with
+
+| Area | Tools |
+| :-- | :-- |
+| **Data and BI** | Python, pandas, SQL, Power BI, DAX, Power Query, Excel |
+| **Automation and AI** | n8n, LLM APIs, Gemini, Selenium, scikit-learn, OpenCV |
+| **Web and mobile** | React, Next.js, React Native, TypeScript, Tailwind CSS, WordPress |
+| **Backend** | Node.js, Express, FastAPI, Flask, PostgreSQL, MySQL, SQLite |
 
 ## Experience
 
-**Data Quality Analyst** · Alliance of Excellence, Islamabad
-<br><sub>Dec 2025 to Present</sub>
-<br>Built Python validation pipelines across 6 survey modules for a World Bank-funded programme, cutting manual QA effort by about 65%. Moved validation rules into YAML configs, so updates that once took days now take minutes, and built Power BI dashboards that track field performance and data quality in real time.
-
-**Automation & Web Solutions Engineer** · Zama Technology, Islamabad
-<br><sub>Jan 2026 to Present</sub>
-<br>Delivered 5+ automation systems, dashboards and web solutions for clients in Pakistan and abroad, including an AI healthcare app, an AI lead generation system and 5+ corporate websites built with React, WordPress and WooCommerce.
-
-**Data Analyst** · GSpec Technologies, Lahore
-<br><sub>Nov 2025 to Jul 2026</sub>
-<br>Ran data extraction and verification across 5+ sources at over 98% accuracy, automated 7+ recurring workflows to halve processing time, and built an AI chatbot and n8n automations that saved the team more than 15 hours a week.
+| Role | Dates |
+| :-- | :-- |
+| **Data Quality Analyst**, Alliance of Excellence | Dec 2025 to present |
+| **Automation and Web Solutions Engineer**, Zama Technology | Jan 2026 to present |
+| **Data Analyst**, GSpec Technologies | Nov 2025 to Jul 2026 |
+| **Business Intelligence Instructor**, Global Ecom Hub | Jun 2026 to Sep 2026 |
+| **Data Analytics Trainer**, Human Care Foundation | Aug 2026 to Sep 2026 |
+| **Web Development Trainer**, Digital Empowerment Network | Mar 2024 to Apr 2024 |
 
 <details>
-<summary><b>Teaching and training</b></summary>
+<summary><b>Awards and certificates</b></summary>
 <br>
 
-**Business Intelligence Instructor** · Global Ecom Hub, Swabi · <sub>Jun 2026 to Sep 2026</sub>
-<br>Taught BI and dashboard development under a KPITB and IMSciences training initiative, and mentored students through real business projects.
-
-**Data Analytics Trainer** · Human Care Foundation, Swabi · <sub>Aug 2026 to Sep 2026</sub>
-<br>Led hands-on training in Excel, Power Query and Power BI, from raw data preparation to interactive dashboards.
-
-**Web Development Trainer** · Digital Empowerment Network, Swabi · <sub>Mar 2024 to Apr 2024</sub>
-<br>Guided students through building websites and setting up freelance careers on Fiverr.
+- First Runner-Up, Climate Theme, IEEEP Fair 2024, Karachi Expo Centre
+- The Catalyst GIKI Incubator (2024) and Net Zero Challenge, National Incubation Centre Peshawar (2023 to 2024)
+- HTML, CSS and JavaScript for Web Developers, Johns Hopkins University (Coursera)
+- Certificate in IT, Web Software and Mobile Web Development (NAVTTC)
+- Information Representation and Data Organization (Huawei Talent Online)
 
 </details>
 
-<br>
+## Work with me
 
-## Featured work
-
-### Urine Hydration & Kidney Stone Risk Detection
-An AI healthcare app that reads a photo of a urine sample and estimates hydration status and kidney stone risk. OpenCV extracts colour features, a scikit-learn model classifies them, and a FastAPI backend serves the results to a clean React interface.
-
-`React` · `FastAPI` · `OpenCV` · `scikit-learn` · `Tailwind CSS`
-
-[![Live demo](https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://urine-hydration-stone-risk-detectio.vercel.app)
-[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/malkiaman-dev/Urine-Hydration-Stone-Risk-Detection-System)
-
-### Crop Yield Prediction System
-A machine learning web app that predicts crop yield for any province or district in Pakistan from rainfall, temperature, pesticide use and planted area. It validates every input, preprocesses data automatically and produces a downloadable PDF report.
-
-`Python` · `Flask` · `scikit-learn` · `pandas` · `ReportLab`
-
-[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/malkiaman-dev/crop-yield-prediction)
-
-### Email Automation Ecosystem
-A family of Python tools for high-volume outreach. A desktop sender rotates across accounts and resumes interrupted campaigns, a bounce analyser spots fully blocked batches, a bounce cleaner separates real failures from out-of-office replies, and an inbox cleaner keeps every account tidy.
-
-`Python` · `SMTP` · `IMAP` · `pandas` · `PyQt6`
-
-[![Source](https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/malkiaman-dev/Email-Automation-System)
-
-### Web Scraping Toolkit
-Five production scrapers for lead generation and market research, with duplicate prevention, live CSV saving and authenticated, multi-source extraction.
-
-[Google Maps](https://github.com/malkiaman-dev/GoogleMapDataExtractor) · [Y Combinator leads](https://github.com/malkiaman-dev/Y-Combinator-Lead-Scraper) · [ACBAR jobs](https://github.com/malkiaman-dev/ACBAR-Jobs-Scraper-App) · [AFR property](https://github.com/malkiaman-dev/AFR.com_Property-Scraper) · [Website email extractor](https://github.com/malkiaman-dev/Websit_url_to_email)
-
-`Python` · `Selenium` · `BeautifulSoup` · `Requests` · `FastAPI`
-
-<details>
-<summary><b>More projects</b></summary>
-<br>
-
-**[Customer Feedback Chatbot](https://github.com/malkiaman-dev/customer-feedback-chatbot)**: an FAQ assistant with retrieval, source references and Gemini integration, built on Streamlit and covered by tests.
-
-**[PIDC Workplan Maker](https://github.com/malkiaman-dev/PIDC_Workplan_Maker)**: a browser tool that plans field survey schedules around staffing, training, buffer days and Pakistan's public holidays, with CSV and Word export.
-
-**[TechTide Studio](https://github.com/malkiaman-dev/TechTideStudio)**: an animated agency website built with React, Vite, Tailwind CSS, Framer Motion and GSAP.
-
-</details>
-
-<br>
-
-## Tech stack
-
-**Data & BI**
-<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**AI, ML & automation**
-<br>
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3C873A?style=flat-square)
-![SMTP / IMAP](https://img.shields.io/badge/SMTP_%2F_IMAP-24292F?style=flat-square&logo=gmail&logoColor=white)
-
-**Web & backend**
-<br>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-
-**Tools & deployment**
-<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
-
-<br>
-
-## Education & recognition
-
-**BS Computer Science, Gold Medalist** · University of Swabi, 2025
-
-**First Runner-Up, Climate Theme** · IEEEP Fair 2024, Karachi Expo Centre
-<br><sub>Presented a solution for transforming plastic waste, judged on feasibility, environmental impact and scalability.</sub>
-
-**Entrepreneurship programmes** · The Catalyst GIKI Incubator (2024) and Net Zero Challenge, National Incubation Centre Peshawar (2023 to 2024)
-
-**Certifications** · HTML5, CSS3 and JavaScript for Web Developers, Johns Hopkins University (Coursera) · Certificate in IT, Web Software and Mobile Web Development (NAVTTC) · Information Representation and Data Organization (Huawei Talent Online)
-
-<br>
-
-## Let's work together
-
-I enjoy talking about data, automation and web projects. The quickest way to reach me is **[mail.malkiaman@gmail.com](mailto:mail.malkiaman@gmail.com)**, or you can browse all of my work in my [repositories](https://github.com/malkiaman-dev?tab=repositories).
+If you have data you can't trust or a task your team repeats every day, email me at **[mail.malkiaman@gmail.com](mailto:mail.malkiaman@gmail.com)**.
