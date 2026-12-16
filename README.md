@@ -1,18 +1,30 @@
 <p><img src="./assets/banner.svg" width="100%" alt="Malki Aman. Data quality, automation, and the apps around them. Islamabad, Pakistan."></p>
 
-I'm a data analyst and automation engineer. I check survey data for a World Bank-funded programme, automate the repetitive work around it, and build the web, mobile and desktop apps people use to act on it. I also teach Power BI and data analytics.
+I'm a data analyst and automation engineer. I check survey data for a World Bank-funded programme, automate the repetitive work around it, and build the web, mobile and desktop apps people use to act on it. I also teach artificial intelligence, Power BI and data analytics.
 
 Gold Medalist, BS Computer Science, University of Swabi (2025).
 
-**[mail.malkiaman@gmail.com](mailto:mail.malkiaman@gmail.com)** &nbsp; **[zamatechnology.com](https://zamatechnology.com)**
+**[mail.malkiaman@gmail.com](mailto:mail.malkiaman@gmail.com)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/malkiaman-dev/)** &nbsp; **[zamatechnology.com](https://zamatechnology.com)**
 
 ## Catching bad data while the team is still in the field
 
 <p><img src="./assets/survey-qa.webp" width="100%" alt="Six survey exports (listing, tracking, household, student, school and driver) go through Python checks within each survey and between surveys, producing a daily error log, enumerator performance and a weekly summary with dashboards."></p>
 
-At Alliance of Excellence I built the Python pipeline that validates six linked surveys, plus the Power BI and Next.js dashboards that show the results. It cut manual QA effort by about 65%, and rule changes that took days now take minutes.
+At Alliance of Excellence I built the Python pipeline that validates six linked surveys. It cut manual QA effort by about 65%. Supervisors now fix problems within 24 hours instead of 3 to 5 days, and rule changes that took days take minutes.
+
+<p><img src="./assets/dashboard.webp" width="100%" alt="The survey quality dashboard filled with sample data: error totals, filters, an error trend over time, and errors by severity and district."></p>
+
+I also built the monitoring dashboard the team works from. It tracks field progress and errors by district and enumerator, gives each role its own access, and exports Word, PDF and Excel reports. The screenshots show sample data.
 
 `Python` `pandas` `YAML` `SurveyCTO` `Power BI` `Next.js`
+
+## Mobile Island, a phone store that sells online
+
+<p><a href="https://mobileisland.com.pk"><img src="./assets/mobile-island.webp" width="100%" alt="Mobile Island home page with smartphones, earbuds, a smart watch and a power bank."></a></p>
+
+The online store of a mobile phone shop in Islamabad, formerly Phones Dukan. It has product variations, wholesale orders, order tracking, live price guides by budget, a shopping assistant that answers from the store's own stock, and a full admin panel. **[Visit the store](https://mobileisland.com.pk)**
+
+`PHP` `MySQL` `JavaScript` `SEO` `Groq`
 
 ## Globvia, an app for students looking abroad
 
@@ -21,6 +33,33 @@ At Alliance of Excellence I built the Python pipeline that validates six linked 
 An Android app that helps university students in Pakistan find scholarships, internships and funded programmes, and see which ones they qualify for. I designed it in Figma and built the app, the API and the admin panel. In development, private repository.
 
 `React Native` `Expo` `TypeScript` `Node.js` `PostgreSQL` `Figma`
+
+## Desktop software for small businesses
+
+<p><img src="./assets/pos.webp" width="100%" alt="Mobile Island POS with sample data: a home screen with sales, cash and stock totals, and a list of sale invoices."></p>
+
+**Mobile Island POS** handles billing, stock and accounts for the same phone shop. It covers sales tax invoices, purchases, payments by cash, JazzCash and Easypaisa, low stock alerts, and profit and tax reports. It works offline on Windows and backs itself up every day.
+
+`Electron` `React` `SQLite`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/haseen-billing.webp" width="100%" alt="Haseen Billing dashboard with sample data: money owed, overdue amounts by age, and top balances.">
+<h3>Haseen Billing</h3>
+Invoicing for a printing company. It shows who owes what and how late they are, makes PDF invoices and receipts, and prepares WhatsApp reminders.
+<br><br><sub>Python, SQLite, JavaScript. Portable Windows app.</sub>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/balance-ledger.webp" width="100%" alt="Balance Ledger dashboard with sample data: receivables, payables, currency profit and recent activity.">
+<h3>Balance Ledger</h3>
+Replaced a 69-account Excel workbook. It works out every balance from the entries, tracks currency deals and their profit, and lists where the old formulas were wrong.
+<br><br><sub>Node.js, SQLite, Electron. Windows app.</sub>
+</td>
+</tr>
+</table>
+
+All three are private client work, shown with sample data.
 
 ## More projects
 
@@ -41,36 +80,68 @@ Estimates hydration and kidney stone risk from a photo of a urine sample. Built 
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://techtidestudio.com"><img src="./assets/techtide.webp" width="100%" alt="TechTide Studio home page with the headline Digital solutions built for modern businesses, and four service cards."></a>
+<h3>TechTide Studio</h3>
+An animated website for a digital agency, with its services, portfolio and contact forms.
+<br><br><sub>React, Vite, Three.js, Framer Motion, GSAP. <a href="https://techtidestudio.com">Visit the site</a>, <a href="https://github.com/malkiaman-dev/TechTideStudio">source</a></sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://zamatechnology.com"><img src="./assets/zama.webp" width="100%" alt="Zama Technology website home page."></a>
-<h3>Zama Technology website</h3>
-An animated company site with 3D graphics, service pages and lead capture.
+<h3>Zama Technology</h3>
+A software company site with 3D graphics, service pages and lead capture.
 <br><br><sub>React, Vite, Three.js, GSAP. <a href="https://zamatechnology.com">Visit the site</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://pidc-roan.vercel.app"><img src="./assets/pidc.webp" width="100%" alt="PIDC website home page with the headline Behind every number is a family, beside a map of Pakistan."></a>
+<h3>PIDC website</h3>
+A site for a research and evaluation consultancy. An interactive map of Pakistan links each district to its projects, with 20 case studies.
+<br><br><sub>Next.js, TypeScript. <a href="https://pidc-roan.vercel.app">Preview</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/malkiaman-dev/crop-yield-prediction"><img src="./assets/crop.webp" width="100%" alt="Crop yield form with a predicted wheat yield for Punjab."></a>
+<h3>Crop yield prediction</h3>
+Estimates yield for 13 crops across 111 districts of Pakistan from rainfall, temperature and pesticide use, with a PDF report.
+<br><br><sub>Python, Flask, scikit-learn. <a href="https://github.com/malkiaman-dev/crop-yield-prediction">Source</a></sub>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/malkiaman-dev/PIDC_Workplan_Maker"><img src="./assets/workplan.webp" width="100%" alt="Workplan Maker form with fields for district, staffing and dates."></a>
 <h3>Fieldwork workplan maker</h3>
 Turns staffing and targets into a survey schedule that skips weekly offs and Pakistan's public holidays, with CSV and Word export.
 <br><br><sub>JavaScript, HTML, CSS. <a href="https://github.com/malkiaman-dev/PIDC_Workplan_Maker">Source</a></sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/malkiaman-dev/customer-feedback-chatbot"><img src="./assets/chatbot.webp" width="100%" alt="FAQ chatbot home screen with suggested questions."></a>
+<h3>FAQ chatbot</h3>
+Answers questions from a set of FAQs and shows the source of each answer. It also works without an AI key.
+<br><br><sub>Python, Streamlit, Gemini. <a href="https://github.com/malkiaman-dev/customer-feedback-chatbot">Source</a></sub>
+</td>
 </tr>
 </table>
 
-**Business software for small companies** (private client work)
+## Automation and smaller tools
 
-- **Shop billing and inventory:** an offline Windows app with sales tax invoices, stock, expenses and profit reports. Electron, React, SQLite.
-- **Print shop billing:** a portable Windows app for invoices, receipts, overdue balances and WhatsApp sharing. Python, SQLite.
-- **Accounts ledger:** replaced a 69-account Excel workbook, and lists every place where the old formulas were wrong. Node.js.
-
-**Also on GitHub:** [crop yield prediction](https://github.com/malkiaman-dev/crop-yield-prediction), [FAQ chatbot with sources](https://github.com/malkiaman-dev/customer-feedback-chatbot), [Google Maps data extractor](https://github.com/malkiaman-dev/GoogleMapDataExtractor), [TechTide Studio website](https://github.com/malkiaman-dev/TechTideStudio), [email automation tools](https://github.com/malkiaman-dev/Email-Automation-System)
+| Project | What it does |
+| :-- | :-- |
+| **AI lead generation** | Crawls company websites, scores each lead and drafts outreach. Cut prospecting time by about 80%. n8n, LLM APIs, Selenium. |
+| **[Email automation tools](https://github.com/malkiaman-dev/Email-Automation-System)** | Five Python apps that send campaigns, find blocked batches, and clean bounces, lists and inboxes. PyQt6, SMTP, IMAP. |
+| **eBay product research** | Finds listings that sell every week in the US, UK and Australia. Python scripts and a Chrome extension. |
+| **Merlin Marks store** | A jewellery and gifts shop built on Bagisto, with a custom design, Pakistani payment methods and shipping. Laravel, PHP. |
+| **Quarry data system** | A form and Excel import for crusher and quarry records, with a Power BI dashboard. Flask, MySQL. |
+| **TikTok upload dashboard** | My dashboard and bulk upload feature, added to the open-source [TiktokAutoUploader](https://github.com/makiisthenes/TiktokAutoUploader). |
+| **[Google Maps data extractor](https://github.com/malkiaman-dev/GoogleMapDataExtractor)** | Collects business names, websites and addresses for market research. Python. |
 
 ## What I work with
 
 | Area | Tools |
 | :-- | :-- |
 | **Data and BI** | Python, pandas, SQL, Power BI, DAX, Power Query, Excel |
-| **Automation and AI** | n8n, LLM APIs, Gemini, Selenium, scikit-learn, OpenCV |
+| **Automation and AI** | n8n, LLM APIs, AI agents, prompt engineering, scikit-learn, OpenCV, Selenium |
 | **Web and mobile** | React, Next.js, React Native, TypeScript, Tailwind CSS, WordPress |
-| **Backend** | Node.js, Express, FastAPI, Flask, PostgreSQL, MySQL, SQLite |
+| **Backend** | Node.js, Express, FastAPI, Flask, PHP, PostgreSQL, MySQL, SQLite |
 
 ## Experience
 
@@ -78,6 +149,7 @@ Turns staffing and targets into a survey schedule that skips weekly offs and Pak
 | :-- | :-- |
 | **Data Quality Analyst**, Alliance of Excellence | Dec 2025 to present |
 | **Automation and Web Solutions Engineer**, Zama Technology | Jan 2026 to present |
+| **Artificial Intelligence Trainer**, Bano Qabil Pakistan | Oct 2026 to present |
 | **Data Analyst**, GSpec Technologies | Nov 2025 to Jul 2026 |
 | **Business Intelligence Instructor**, Global Ecom Hub | Jun 2026 to Sep 2026 |
 | **Data Analytics Trainer**, Human Care Foundation | Aug 2026 to Sep 2026 |
