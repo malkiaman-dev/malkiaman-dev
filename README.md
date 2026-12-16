@@ -1,4 +1,4 @@
-<p><img src="./assets/banner.svg" width="100%" alt="Malki Aman. Data quality, automation, and the apps around them. Islamabad, Pakistan."></p>
+<p><img src="./assets/banner.svg" width="100%" alt="Malki Aman. Data quality, automation, Web and the apps around them. Islamabad, Pakistan."></p>
 
 I'm a data analyst and automation engineer. I check survey data for a World Bank-funded programme, automate the repetitive work around it, and build the web, mobile and desktop apps people use to act on it. I also teach artificial intelligence, Power BI and data analytics.
 
