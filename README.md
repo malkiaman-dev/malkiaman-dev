@@ -8,7 +8,7 @@ Gold Medalist, BS Computer Science, University of Swabi (2025). Based in Islamab
 
 | Role | What I do |
 | :-- | :-- |
-| **[Data Analyst](#data-analytics-and-data-quality)** | Data quality checks, analysis, and Monitoring & Evaluation and web dashboards |
+| **[Data Analyst](#data-analytics-and-data-quality)** | Data quality checks, analysis, Monitoring & Evaluation and web dashboards |
 | **[AI Automation Engineer](#ai-engineering-and-automation)** | LLM workflows, machine learning apps and data collection |
 | **[Web Solutions Engineer](#web-and-app-engineering)** | Online stores, web platforms, mobile and desktop apps |
 
