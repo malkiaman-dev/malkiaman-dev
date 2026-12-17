@@ -1,4 +1,4 @@
-<p><img src="./assets/banner.svg" width="100%" alt="Malki Aman. Data Analyst, AI Automation Engineer and Web Solutions Engineer."></p>
+<p><img src="./assets/banner.svg" width="100%" alt="Malak Aman. Data Analyst, AI Automation Engineer and Web Solutions Engineer."></p>
 
 I find the errors in data, automate the work around it, and build the software people use to act on it. I do this for a World Bank-funded survey programme and for businesses in Pakistan, and I teach artificial intelligence, Power BI and data analytics.
 
