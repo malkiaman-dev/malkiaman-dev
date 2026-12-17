@@ -2,7 +2,7 @@
 
 I find the errors in data, automate the work around it, and build the software people use to act on it. I do this for a World Bank-funded survey programme and for businesses in Pakistan, and I teach artificial intelligence, Power BI and data analytics.
 
-Gold Medalist, BS Computer Science, University of Swabi (2025). Based in Islamabad.
+Gold Medalist, BS Computer Science, University of Swabi (2025). Based in Swabi.
 
 **[mail.malkiaman@gmail.com](mailto:mail.malkiaman@gmail.com)** &nbsp; **[LinkedIn](https://www.linkedin.com/in/malkiaman-dev/)** &nbsp; **[zamatechnology.com](https://zamatechnology.com)**
 
